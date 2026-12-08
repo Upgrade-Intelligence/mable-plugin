@@ -53,7 +53,7 @@ The Cursor connection also includes Mable's asset tools (sprite animation, visua
 
 ## Repository layout
 
-- `.claude-plugin/` and `.mcp.json`: the Claude and Claude Code plugin (game publishing tools).
+- `claude/`: the Claude and Claude Code plugin (game publishing tools). `.claude-plugin/marketplace.json` at the root points to it. Submit this folder (not the repository root) to the Claude plugin directory.
 - `.cursor-plugin/` and `mcp.json`: the Cursor plugin (all Mable tools).
 - `openai/`: the ChatGPT and Codex plugin package. Zip the contents of this folder (so `plugin.json` is at the root of the archive) to upload it.
 
