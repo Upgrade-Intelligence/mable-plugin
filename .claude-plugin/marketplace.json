@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "mable",
-      "source": "./",
+      "source": "./claude",
       "description": "Publish the HTML games your AI makes as playable links, manage drafts and versions, and see how your games are played."
     }
   ]
