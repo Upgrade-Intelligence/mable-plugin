@@ -18,5 +18,7 @@
     "game-development",
     "playtest"
   ],
-  "privacyPolicyUrl": "https://mable.gg/privacy"
+  "privacyPolicyUrl": "https://mable.gg/privacy",
+  "supportUrl": "https://mable.gg/support",
+  "termsOfServiceUrl": "https://mable.gg/terms"
 }
